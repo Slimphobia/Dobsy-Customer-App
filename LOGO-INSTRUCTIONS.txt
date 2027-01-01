@@ -1,0 +1,13 @@
+DOBSY LOGO UPDATE
+
+Upload dobsy-logo.jpg, icon-192.png, icon-512.png and manifest.webmanifest to the ROOT of Slimphobia/Dobsy-Customer-App. Replace the existing manifest.webmanifest when prompted.
+
+Then edit index.html in GitHub. Find:
+<div class="brand">🛡️ Dobsy Pest Control Services<small>THE BUG STOP!!!</small></div>
+Replace with:
+<div class="brand"><img src="dobsy-logo.jpg" alt="Dobsy Pest Control Services logo" width="56" height="56" style="width:56px;height:56px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:10px"><span style="display:inline-block;vertical-align:middle">Dobsy Pest Control Services<small>THE BUG STOP!!!</small></span></div>
+
+Inside <head>, add this if absent:
+<link rel="icon" type="image/png" href="icon-192.png">
+
+For already-installed apps, remove and reinstall the home-screen shortcut if the icon does not refresh.
